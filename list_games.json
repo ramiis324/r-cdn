@@ -1413,6 +1413,16 @@
     "popular": true
   },
   {
+    "gameIndex": "https://multiverseg.github.io/littlealchemy2/",
+    "gameName": "Little Alchemy 2",
+    "popular": false,
+    "details": {
+      "Release Date": "August 23, 2017",
+      "Credits": "Recloak",
+      "Mode": "Single player - combine elements to discover new ones"
+    }
+  },
+  {
     "gameIndex": "selenite/littlealchemy/index.html",
     "gameName": "Little Alchemy",
     "popular": false
